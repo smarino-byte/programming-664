@@ -5,3 +5,38 @@ This project investigates the geographical distribution of textile objects in th
 Rationale Statement 
 
 Museum collections reflect historical, cultural, and institutional decisions about which objects are acquired, preserved, and represented. Textiles are particularly interesting in this context because of their connections to cultural identity, craftsmanship, trade, and exchange across geographical boundaries. This project was motivated by an interest in understanding how the geographical representation of textiles within the Metropolitan Museum of Art has changed throughout its collecting history. Additionally, the project explores the challenges associated with museum metadata, particularly how inconsistent terminology and incomplete geographical information can influence the interpretation of collection data.
+
+Workflow
+
+- Libraries and tools: 
+Python in a Jupyter Notebook, using Pandas for data manipulation and analysis and Plotly for interactive data visualization. 
+
+- Data collection: 
+Download the Metropolitan Museum of Art's Open Access CSV dataset.
+
+- Data filtering: 
+Isolate textile objects and select relevant descriptive, geographical, and accession metadata.
+
+- Data exploration: 
+Examine the dataset to identify missing values, inconsistencies, and variations in geographical terminology.
+
+- Data standardization: 
+Create a custom Python dictionary to standardize country names and geographical terminology while preserving the original metadata.
+
+- Data enrichment: 
+Infer geographical associations from the Culture field, where appropriate, when country information is missing.
+
+- Data provenance: 
+Document the source of geographical information to distinguish original metadata from inferred values.
+
+- Data visualization: 
+Use Plotly to create interactive geographical maps illustrating the distribution of textile objects.
+
+- Data analysis: 
+Examine geographical representation and changes in the museum's collecting practices over time based on accession years.
+
+Future Uses 
+
+The methodology developed for this project could be applied to other object classifications within the Metropolitan Museum of Art or to publicly available datasets from other cultural heritage institutions. Future research could compare the geographical representation of textiles across different museums, investigate acquisition patterns during specific historical periods, or incorporate additional metadata such as credit lines and acquisition methods. The geographical standardization dictionary could also be expanded to accommodate historical territories, regional identities, and more complex geographical associations. More broadly, the project could support research into collection representation, institutional collecting histories, and the quality and limitations of museum metadata.
+
+
