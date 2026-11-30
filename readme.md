@@ -1,1 +1,7 @@
 The Geography of Art: Where Does the Met’s Collection Come From?
+
+This project investigates the geographical distribution of textile objects in the collection of the Metropolitan Museum of Art and how the museum's collecting practices have evolved over time. Using publicly available collection metadata from the Metropolitan Museum of Art's Open Access dataset, the project examines the relationship between the geographical associations of textile objects and their accession years. Particular attention is given to the cleaning, standardization, and enrichment of geographical metadata to address inconsistencies and missing information within the dataset. Through interactive maps and data visualizations, the project explores geographical patterns, trends, and potential imbalances in the museum's textile collection.
+
+Rationale Statement 
+
+Museum collections reflect historical, cultural, and institutional decisions about which objects are acquired, preserved, and represented. Textiles are particularly interesting in this context because of their connections to cultural identity, craftsmanship, trade, and exchange across geographical boundaries. This project was motivated by an interest in understanding how the geographical representation of textiles within the Metropolitan Museum of Art has changed throughout its collecting history. Additionally, the project explores the challenges associated with museum metadata, particularly how inconsistent terminology and incomplete geographical information can influence the interpretation of collection data.
