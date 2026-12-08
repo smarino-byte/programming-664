@@ -41,10 +41,9 @@ The methodology developed for this project could be applied to other object clas
 
 Relevant Files
 
-- textiles(1).ipynb — Jupyter Notebook containing the Python code used for data filtering, cleaning, geographical standardization, metadata enrichment, analysis, and interactive visualizations.
+- textiles_data.ipynb — Jupyter Notebook containing the Python code used for data filtering, cleaning, geographical standardization, metadata enrichment, analysis, and interactive visualizations.
+- textiles_visualizations.ipynb - Jupyter Notebook containing the Python code used for all the different data visualizations created for the project.
 - textiles_cleaned.csv — Complete processed dataset containing 32,066 textile objects. Includes original collection metadata, standardized country names, geographical attribution types, alternative geographical associations, and the sources of geographical information.
 - textiles_geographic.csv — Subset of the cleaned dataset containing 26,209 textile objects with identified geographical associations. Used for geographical and temporal analysis.
 - country_counts.csv — Summary dataset containing 87 country entries, the number of textile objects associated with each country, and their percentage of the geographically identified collection.
-- unmapped_countries.csv — Dataset containing 203 textile records whose original country metadata could not be standardized during the initial mapping process. Retained for further investigation and transparency.
-- unmapped_cultures.csv — Dataset containing 3,510 textile records whose geographical associations could not be determined through their cultural metadata. Retained to document the limitations of the geographical enrichment process and support future research.
 - Data Source: The original dataset is available through the Metropolitan Museum of Art's Open Access GitHub repository: https://github.com/metmuseum/openaccess
